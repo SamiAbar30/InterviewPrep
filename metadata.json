@@ -1,0 +1,6 @@
+{
+  "name": "Spanish Interview Coach",
+  "description": "AI-powered Spanish job interview practice with real-time feedback, rich voice pronunciation analysis, grammar correction, custom difficulties, and progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
